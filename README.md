@@ -5,7 +5,7 @@
 不是一本书,不是 newsletter,也不是教程。
 是一摞会被反复翻的页面。
 
-🔗 在线访问:https://<your-username>.github.io/Zero-Pages/
+🔗 在线访问:https://<jeekeagle>.github.io/Zero-Pages/
 
 ## 写什么
 
@@ -74,14 +74,14 @@ git init
 git add .
 git commit -m "init: 站点初始版本"
 git branch -M main
-git remote add origin https://github.com/<your-username>/Zero-Pages.git
+git remote add origin https://github.com/<jeekeagle>/Zero-Pages.git
 git push -u origin main
 ```
 
 3. 在 GitHub 仓库页 → **Settings** → **Pages**
 4. Source 选 **Deploy from a branch**
 5. Branch 选 `main`,目录 `/ (root)`,保存
-6. 等待 1-2 分钟,访问 `https://<your-username>.github.io/Zero-Pages/`
+6. 等待 1-2 分钟,访问 `https://<jeekeagle>.github.io/Zero-Pages/`
 
 ### 后续写作流程
 
